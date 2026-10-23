@@ -6,7 +6,7 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 ## Status
 - [x] Sessions table (`sql/sessions.sql`): one row per session, funnel flags, deduplicated revenue
 - [x] Data-quality checks (NULL session ids, placeholder values, duplicate purchases)
-- [ ] Checkout funnel by device
+- [x] Checkout funnel by device (add_to_cart excluded from strict chain: under-tracked)
 - [ ] Weekly retention cohorts
 - [ ] Product-category conversion
 - [ ] Hypothesis test (mobile vs desktop session purchase rate)

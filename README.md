@@ -15,5 +15,8 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - [ ] Write-up & recommendation
 
 ## Files
-- `analysis.ipynb`: queries (run via `google-cloud-bigquery` / `pandas_gbq`) and results
+- `01_sessions_and_funnel.ipynb`: sessions table build, data-quality checks, checkout funnel
+- `02_retention_cohorts.ipynb`: weekly retention cohorts
+- `03_category_conversion.ipynb`: product-category conversion
+- `04_hypothesis_test.ipynb`: mobile vs desktop significance test
 - `sql/sessions.sql`: SQL that builds the sessions table

@@ -20,5 +20,6 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - `03_category_conversion.ipynb`: product-category conversion
 - `04_hypothesis_test.ipynb`: mobile vs desktop significance test
 - `05_kpi_framework.ipynb`: KPI framework, weekly KPIs, revenue data-quality check
+- `06_dashboard_prep.ipynb`: BigQuery view (`ga4.sessions_dashboard`, through Jan 23 2021) and cohort table (`ga4.retention_cohorts`) for the Looker Studio dashboard
 - `sql/sessions.sql`: SQL that builds the sessions table
 - `sql/retention_cohorts.sql`: weekly retention cohort table

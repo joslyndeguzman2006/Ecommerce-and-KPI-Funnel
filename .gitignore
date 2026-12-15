@@ -2,3 +2,6 @@
 .ipynb_checkpoints/
 *.pdf
 Recent – BigQuery*
+
+# Tableau lock/recovery files
+*.twbr

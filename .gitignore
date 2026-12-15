@@ -5,3 +5,5 @@ Recent – BigQuery*
 
 # Tableau lock/recovery files
 *.twbr
+# Tableau: keep only the packaged workbook (.twbx)
+*.twb

@@ -7,7 +7,7 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - [x] Sessions table (`sql/sessions.sql`): one row per session, funnel flags, deduplicated revenue
 - [x] Data-quality checks (NULL session ids, placeholder values, duplicate purchases)
 - [x] Checkout funnel by device (add_to_cart excluded from strict chain: under-tracked)
-- [ ] Weekly retention cohorts
+- [x] Weekly retention cohorts (`sql/retention_cohorts.sql`): holiday cohorts' week-1 retention 4.19% vs 6.22% for early November (one-sided z-test, p < 0.001; holds without the Nov 1 cohort)
 - [ ] Product-category conversion
 - [ ] Hypothesis test (mobile vs desktop session purchase rate)
 - [ ] KPI framework
@@ -20,3 +20,4 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - `03_category_conversion.ipynb`: product-category conversion
 - `04_hypothesis_test.ipynb`: mobile vs desktop significance test
 - `sql/sessions.sql`: SQL that builds the sessions table
+- `sql/retention_cohorts.sql`: weekly retention cohort table

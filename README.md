@@ -10,7 +10,7 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - [x] Weekly retention cohorts (`sql/retention_cohorts.sql`): holiday cohorts' week-1 retention 4.19% vs 6.22% for early November (one-sided z-test, p < 0.001; holds without the Nov 1 cohort)
 - [ ] Product-category conversion
 - [x] Hypothesis test (mobile vs desktop session purchase rate): 1.39% vs 1.31%, two-sided p = 0.051, no significant difference
-- [ ] KPI framework
+- [x] KPI framework (`05_kpi_framework.ipynb`): revenue per session $1.00 (north star), session conversion 1.36%, checkout completion 42.9%, AOV $73.82 (guardrail); Nov 1 2020 – Jan 23 2021, because revenue is missing for most purchases from Jan 26
 - [ ] Looker Studio dashboard
 - [ ] Write-up & recommendation
 
@@ -19,5 +19,6 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - `02_retention_cohorts.ipynb`: weekly retention cohorts
 - `03_category_conversion.ipynb`: product-category conversion
 - `04_hypothesis_test.ipynb`: mobile vs desktop significance test
+- `05_kpi_framework.ipynb`: KPI framework, weekly KPIs, revenue data-quality check
 - `sql/sessions.sql`: SQL that builds the sessions table
 - `sql/retention_cohorts.sql`: weekly retention cohort table

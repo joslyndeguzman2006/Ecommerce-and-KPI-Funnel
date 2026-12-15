@@ -9,7 +9,7 @@ Analysis of the public GA4 export `bigquery-public-data.ga4_obfuscated_sample_ec
 - [x] Checkout funnel by device (add_to_cart excluded from strict chain: under-tracked)
 - [x] Weekly retention cohorts (`sql/retention_cohorts.sql`): holiday cohorts' week-1 retention 4.19% vs 6.22% for early November (one-sided z-test, p < 0.001; holds without the Nov 1 cohort)
 - [ ] Product-category conversion
-- [ ] Hypothesis test (mobile vs desktop session purchase rate)
+- [x] Hypothesis test (mobile vs desktop session purchase rate): 1.39% vs 1.31%, two-sided p = 0.051, no significant difference
 - [ ] KPI framework
 - [ ] Looker Studio dashboard
 - [ ] Write-up & recommendation
